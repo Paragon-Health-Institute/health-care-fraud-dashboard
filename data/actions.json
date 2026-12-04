@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-02T04:42:52.364288",
+    "last_updated": "2026-12-04T16:04:05.996018",
     "version": "1.0",
-    "last_scraped": "2026-12-03T09:10:25.673469"
+    "last_scraped": "2026-12-04T16:04:05.996009"
   },
   "actions": [
     {
@@ -24513,6 +24513,129 @@
       ],
       "doj_topics": [
         "False Claims Act"
+      ]
+    },
+    {
+      "id": "doj-2026-12-04-3766438976",
+      "date": "2026-12-04",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "FBI “Most Wanted Fraudster” Returned to Houston to Face Charges in $142M Medicare Fraud Scheme",
+      "amount": "$142 Million",
+      "amount_numeric": 142000000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Medicaid",
+        "Genetic Testing",
+        "Lab Testing"
+      ],
+      "entities": [],
+      "state": "TX",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-03-4079431061",
+      "date": "2026-12-03",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Nurse Who Ran O.C. Hospice Care Facility Sentenced to 15 Months in Federal Prison for Running Multimillion-Dollar Medicare Fraud",
+      "amount": "$2.2 Million",
+      "amount_numeric": 2200000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-cdca/pr/nurse-who-ran-oc-hospice-care-facility-sentenced-15-months-federal-prison-running",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Hospice"
+      ],
+      "entities": [],
+      "state": "CA",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-03-136697906",
+      "date": "2026-12-03",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "U.S. Attorney’s Office Hosts Meeting of the Western District’s Health Care Fraud Working Group",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-wdnc/pr/us-attorneys-office-hosts-meeting-western-districts-health-care-fraud-working-group",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Medicaid",
+        "TRICARE"
+      ],
+      "entities": [],
+      "state": "NC",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-03-1519517070",
+      "date": "2026-12-03",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Former Medical Director for North Hollywood Hospice Companies Pleads Guilty to $10.1 Million Hospice Care Con on Medicare",
+      "amount": "$10.1 Million",
+      "amount_numeric": 10100000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-cdca/pr/former-medical-director-north-hollywood-hospice-companies-pleads-guilty-101-million",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Hospice"
+      ],
+      "entities": [],
+      "state": "CA",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-03-3401627643",
+      "date": "2026-12-03",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Estonian National Pleads Guilty to Laundering Health Care Fraud Proceeds",
+      "amount": "$3 Million",
+      "amount_numeric": 3000000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/estonian-foreign-national-pleads-guilty-laundering-health-care-fraud-proceeds",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "DME"
+      ],
+      "entities": [],
+      "state": "NY",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
       ]
     }
   ]
