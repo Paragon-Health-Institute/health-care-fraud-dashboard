@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T16:04:05.996018",
+    "last_updated": "2026-12-05T16:29:16.723823",
     "version": "1.0",
-    "last_scraped": "2026-12-04T16:04:05.996009"
+    "last_scraped": "2026-12-05T16:29:16.723812"
   },
   "actions": [
     {
@@ -24636,6 +24636,33 @@
       "auto_fetched": true,
       "related_agencies": [
         "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-04-223989022",
+      "date": "2026-12-04",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Los Angeles-Area Doctor Pleads Guilty to $10M Hospice Fraud Scheme Targeting Medicare",
+      "amount": "$10 Million",
+      "amount_numeric": 10000000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/los-angeles-area-doctor-pleads-guilty-10m-hospice-fraud-scheme-targeting-medicare",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Hospice"
+      ],
+      "entities": [],
+      "state": "CA",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ],
+      "doj_topics": [
+        "Elder Justice"
       ]
     }
   ]
