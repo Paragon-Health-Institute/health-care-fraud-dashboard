@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Oversight review queue. Items scraped via `update.py --oversight-only` land here, get classified by audit-oversight + ai-review-oversight, and either auto-promote into actions.json or wait for human review.",
-    "last_scraped": "2026-12-06T17:16:55.042418",
+    "last_scraped": "2026-12-07T22:00:42.576561",
     "last_updated": "2026-04-19T17:48:53.435434"
   },
   "items": [
@@ -2164,6 +2164,7 @@
     "https://waysandmeans.house.gov/2026/12/02/chairman-smith-on-house-floor-bipartisan-reforms-deliver-faster-access-to-care-and-cut-red-tape-for-seniors/",
     "https://www.gao.gov/products/gao-27-108417",
     "https://www.gao.gov/products/gao-27-108410",
-    "https://www.gao.gov/products/oig-27-01"
+    "https://www.gao.gov/products/oig-27-01",
+    "https://www.gao.gov/products/gao-27-108480"
   ]
 }
