@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T19:38:50.702626",
+    "last_updated": "2026-12-08T20:34:42.717032",
     "version": "1.0",
     "last_scraped": "2026-12-08T19:38:50.702618"
   },
@@ -24756,6 +24756,68 @@
       "related_agencies": [
         "HHS-OIG"
       ]
+    },
+    {
+      "id": "hhs-oig-2026-12-04-1508110964",
+      "date": "2026-12-04",
+      "agency": "HHS-OIG",
+      "type": "Audit",
+      "title": "Florida Made Over $47 Million in Unallowable Managed Care Capitation Payments on Behalf of Incarcerated Medicaid Enrollees",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://oig.hhs.gov/reports/all/2026/florida-made-over-47-million-in-unallowable-managed-care-capitation-payments-on-behalf-of-incarcerated-medicaid-enrollees/",
+      "link_label": "HHS-OIG Report",
+      "social_posts": [],
+      "tags": [
+        "Medicaid",
+        "Medicaid Managed Care"
+      ],
+      "entities": [],
+      "state": "FL",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": []
+    },
+    {
+      "id": "hhs-oig-2026-12-03-2094628811",
+      "date": "2026-12-03",
+      "agency": "HHS-OIG",
+      "type": "Report",
+      "title": "Fall 2026 Semiannual Report to Congress",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://oig.hhs.gov/reports/all/2026/fall-2026-semiannual-report-to-congress/",
+      "link_label": "HHS-OIG Report",
+      "social_posts": [],
+      "tags": [],
+      "entities": [],
+      "state": null,
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": []
+    },
+    {
+      "id": "hhs-oig-2026-12-01-319695726",
+      "date": "2026-12-01",
+      "agency": "HHS-OIG",
+      "type": "Audit",
+      "title": "Medicare Reimbursed Transplant Hospitals Approximately $475,000 for Organ Acquisition Costs That Did Not Comply With Medicare Requirements",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://oig.hhs.gov/reports/all/2026/medicare-reimbursed-transplant-hospitals-approximately-475000-for-organ-acquisition-costs-that-did-not-comply-with-medicare-requirements/",
+      "link_label": "HHS-OIG Report",
+      "social_posts": [],
+      "tags": [
+        "Medicare"
+      ],
+      "entities": [],
+      "state": null,
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": []
     }
   ]
 }
