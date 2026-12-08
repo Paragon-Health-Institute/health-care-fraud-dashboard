@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-05T16:29:16.723823",
+    "last_updated": "2026-12-08T19:38:50.702626",
     "version": "1.0",
-    "last_scraped": "2026-12-07T20:54:03.360661"
+    "last_scraped": "2026-12-08T19:38:50.702618"
   },
   "actions": [
     {
@@ -24663,6 +24663,98 @@
       ],
       "doj_topics": [
         "Elder Justice"
+      ]
+    },
+    {
+      "id": "doj-2026-12-07-3348119070",
+      "date": "2026-12-07",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program",
+      "amount": "$1.8 Million",
+      "amount_numeric": 1800000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicaid"
+      ],
+      "entities": [],
+      "state": "MN, PA",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-04-3866363269",
+      "date": "2026-12-04",
+      "agency": "DOJ",
+      "type": "Civil Action",
+      "title": "U.S. Attorney Announces $7.5 Million Settlement With Diagnostic Testing Facility And Its Former CEO For Submitting False Claims To Medicare",
+      "amount": "$7.5 Million",
+      "amount_numeric": 7500000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-sdny/pr/us-attorney-announces-75-million-settlement-diagnostic-testing-facility-and-its-former",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare"
+      ],
+      "entities": [],
+      "state": "NY",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-07-2859424781",
+      "date": "2026-12-07",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme",
+      "amount": "$730 Million",
+      "amount_numeric": 730000000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "ACA"
+      ],
+      "entities": [],
+      "state": "MO",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-07-3504988318",
+      "date": "2026-12-07",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Illegal Alien Sentenced to Two Years in Prison for Healthcare Benefit Fraud and Aggravated Identity Theft",
+      "amount": "$80,000",
+      "amount_numeric": 80000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-ma/pr/illegal-alien-sentenced-two-years-prison-healthcare-benefit-fraud-and-aggravated",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicaid"
+      ],
+      "entities": [],
+      "state": "MA",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
       ]
     }
   ]
