@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Oversight review queue. Items scraped via `update.py --oversight-only` land here, get classified by audit-oversight + ai-review-oversight, and either auto-promote into actions.json or wait for human review.",
-    "last_scraped": "2026-12-08T20:34:42.524711",
+    "last_scraped": "2026-12-09T23:33:15.334692",
     "last_updated": "2026-04-19T17:48:53.435434"
   },
   "items": [
@@ -1860,6 +1860,32 @@
       "ai_confidence": 85,
       "ai_reason": "This HHS-OIG audit addresses compliance with life safety, emergency preparedness, and infection control standards at ICF/IID facilities, which are operational/quality-of-care oversight matters, not he",
       "ai_model": "claude-haiku-4-5-20251001"
+    },
+    {
+      "id": "congress-2026-12-09-1425935698",
+      "date": "2026-12-09",
+      "agency": "Congress",
+      "type": "Investigation",
+      "title": "Chairman Comer’s Bill to Stop Fraud in Federal Programs Slated to Become Law - United States House Committee on Oversight and Government Reform",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://oversight.house.gov/release/chairman-comers-bill-to-stop-fraud-in-federal-programs-slated-to-become-law/",
+      "link_label": "House Oversight Release",
+      "social_posts": [],
+      "tags": [
+        "Hospice"
+      ],
+      "entities": [],
+      "state": "CA",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [],
+      "flag_reason": "fraud signal but no healthcare reference in title — needs AI review",
+      "ai_decision": "healthcare_fraud_oversight",
+      "ai_confidence": 72,
+      "ai_reason": "A congressional bill targeting fraud in federal programs is oversight-relevant, and given the House Oversight Committee's healthcare-fraud jurisdiction, this likely includes healthcare components, tho",
+      "ai_model": "claude-haiku-4-5-20251001"
     }
   ],
   "rejected_links": [
@@ -2217,6 +2243,7 @@
     "https://www.gao.gov/products/oig-27-01",
     "https://www.gao.gov/products/gao-27-108480",
     "https://www.gao.gov/products/oig-27-02",
-    "https://waysandmeans.house.gov/2026/12/08/smith-statement-on-selection-as-ways-means-republican-leader-for-120th-congress/"
+    "https://waysandmeans.house.gov/2026/12/08/smith-statement-on-selection-as-ways-means-republican-leader-for-120th-congress/",
+    "https://www.gao.gov/products/gao-27-109271"
   ]
 }
