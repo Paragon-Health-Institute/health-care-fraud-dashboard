@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T20:34:42.717032",
+    "last_updated": "2026-12-09T22:34:14.309196",
     "version": "1.0",
-    "last_scraped": "2026-12-08T19:38:50.702618"
+    "last_scraped": "2026-12-09T22:34:14.309184"
   },
   "actions": [
     {
@@ -24818,6 +24818,52 @@
       "source_type": "official",
       "auto_fetched": true,
       "related_agencies": []
+    },
+    {
+      "id": "doj-2026-12-08-3471247714",
+      "date": "2026-12-08",
+      "agency": "DOJ",
+      "type": "Civil Action",
+      "title": "Former operator of Texas dental practices agrees to pay $3.9 million to resolve allegations of false Medicaid claims for pediatric dental services",
+      "amount": "$3.9 Million",
+      "amount_numeric": 3900000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-ndtx/pr/former-operator-texas-dental-practices-agrees-pay-39-million-resolve-allegations-false",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicaid"
+      ],
+      "entities": [],
+      "state": "TX",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-08-2238522131",
+      "date": "2026-12-08",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Former Connecticut Nurse Charged with Fraudulently Obtaining APRN License, Writing Thousands of Illegal Prescriptions",
+      "amount": "$1 Million",
+      "amount_numeric": 1000000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-ct/pr/former-connecticut-nurse-charged-fraudulently-obtaining-aprn-license-writing-thousands",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicaid"
+      ],
+      "entities": [],
+      "state": "CT",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
     }
   ]
 }
