@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-09T22:34:14.309196",
+    "last_updated": "2026-12-11T00:20:03.403294",
     "version": "1.0",
-    "last_scraped": "2026-12-09T22:34:14.309184"
+    "last_scraped": "2026-12-11T00:20:03.403286"
   },
   "actions": [
     {
@@ -24859,6 +24859,100 @@
       ],
       "entities": [],
       "state": "CT",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-10-2733285835",
+      "date": "2026-12-10",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Telemedicine Company Owner Convicted of $784M Medicare Fraud for Durable Medicine Equipment Scheme",
+      "amount": "$784 Million",
+      "amount_numeric": 784000000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/telemedicine-company-owner-convicted-784m-medicare-fraud-durable-medicine-equipment-scheme",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Medicaid",
+        "DME",
+        "Pharmacy",
+        "Telehealth"
+      ],
+      "entities": [],
+      "state": "NJ",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-10-1330970033",
+      "date": "2026-12-10",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Justice Department’s Health Care Fraud Section and SDNY Announce Health Care Fraud Task Force",
+      "amount": "$48 Million",
+      "amount_numeric": 48000000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "entities": [],
+      "state": "NY",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": []
+    },
+    {
+      "id": "doj-2026-12-10-3793896092",
+      "date": "2026-12-10",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "California Owner of Drug Addiction Treatment Facilities Sentenced to 2 Years in Prison for Paying and Receiving Over $2M in Illegal Kickbacks for Patient Referrals",
+      "amount": "$2 Million",
+      "amount_numeric": 2000000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/california-owner-drug-addiction-treatment-facilities-sentenced-2-years-prison-paying-and",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Addiction Treatment"
+      ],
+      "entities": [],
+      "state": "CA",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": []
+    },
+    {
+      "id": "doj-2026-12-10-543433502",
+      "date": "2026-12-10",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Owner of Medical Staffing Company Sentenced to 6 Months in Prison for Facilitating an $11M Health Care Fraud Scheme",
+      "amount": "$11 Million",
+      "amount_numeric": 11000000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/owner-medical-staffing-company-sentenced-6-months-prison-facilitating-11m-health-care-fraud",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "DME"
+      ],
+      "entities": [],
+      "state": "FL",
       "source_type": "official",
       "auto_fetched": true,
       "related_agencies": [
