@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Oversight review queue. Items scraped via `update.py --oversight-only` land here, get classified by audit-oversight + ai-review-oversight, and either auto-promote into actions.json or wait for human review.",
-    "last_scraped": "2026-12-11T01:40:48.742371",
+    "last_scraped": "2026-12-12T01:38:19.099750",
     "last_updated": "2026-04-19T17:48:53.435434"
   },
   "items": [
@@ -1886,6 +1886,30 @@
       "ai_confidence": 72,
       "ai_reason": "A congressional bill targeting fraud in federal programs is oversight-relevant, and given the House Oversight Committee's healthcare-fraud jurisdiction, this likely includes healthcare components, tho",
       "ai_model": "claude-haiku-4-5-20251001"
+    },
+    {
+      "id": "gao-2026-12-11-2841720724",
+      "date": "2026-12-11",
+      "agency": "GAO",
+      "type": "Audit",
+      "title": "Health Care Funding: Federal Funding for Certain Organizations Providing Health-Related Services, 2022 Through 2025",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://www.gao.gov/products/gao-27-108666",
+      "link_label": "GAO Report",
+      "social_posts": [],
+      "tags": [],
+      "entities": [],
+      "state": null,
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [],
+      "flag_reason": "HC program mentioned but no fraud signal — needs AI review",
+      "ai_decision": "not_oversight",
+      "ai_confidence": 85,
+      "ai_reason": "This GAO audit examines federal funding to health-related service organizations, which is a general federal spending review unrelated to fraud detection, improper payments, or program-integrity findin",
+      "ai_model": "claude-haiku-4-5-20251001"
     }
   ],
   "rejected_links": [
@@ -2246,6 +2270,8 @@
     "https://waysandmeans.house.gov/2026/12/08/smith-statement-on-selection-as-ways-means-republican-leader-for-120th-congress/",
     "https://www.gao.gov/products/gao-27-109271",
     "https://www.gao.gov/products/gao-27-109010",
-    "https://www.gao.gov/products/gao-27-109577"
+    "https://www.gao.gov/products/gao-27-109577",
+    "https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2026-improper-payments-fact-sheet",
+    "https://www.gao.gov/products/gao-27-108972"
   ]
 }

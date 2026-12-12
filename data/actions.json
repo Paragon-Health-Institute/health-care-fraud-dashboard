@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-11T00:20:03.403294",
+    "last_updated": "2026-12-12T01:38:19.258681",
     "version": "1.0",
     "last_scraped": "2026-12-12T00:37:53.948749"
   },
@@ -24958,6 +24958,28 @@
       "related_agencies": [
         "HHS-OIG"
       ]
+    },
+    {
+      "id": "medpac-2026-12-11-3048241216",
+      "date": "2026-12-11",
+      "agency": "MedPAC",
+      "type": "Audit",
+      "title": "Strengthening program integrity in the hospice and home health benefits",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://www.medpac.gov/document/strengthening-program-integrity-in-the-hospice-and-home-health-benefits/",
+      "link_label": "MedPAC Report",
+      "social_posts": [],
+      "tags": [
+        "Hospice",
+        "Home Health"
+      ],
+      "entities": [],
+      "state": null,
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": []
     }
   ]
 }
