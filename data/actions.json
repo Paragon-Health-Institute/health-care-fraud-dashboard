@@ -24896,10 +24896,8 @@
       "id": "doj-2026-12-10-1330970033",
       "date": "2026-12-10",
       "agency": "DOJ",
-      "type": "Criminal Enforcement",
+      "type": "Structural/Organizational",
       "title": "Justice Department’s Health Care Fraud Section and SDNY Announce Health Care Fraud Task Force",
-      "amount": "$48 Million",
-      "amount_numeric": 48000000.0,
       "officials": [],
       "link": "https://www.justice.gov/opa/pr/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force",
       "link_label": "DOJ Press Release",
@@ -24912,7 +24910,9 @@
       "state": "NY",
       "source_type": "official",
       "auto_fetched": true,
-      "related_agencies": []
+      "related_agencies": [
+        "HHS-OIG"
+      ]
     },
     {
       "id": "doj-2026-12-10-3793896092",

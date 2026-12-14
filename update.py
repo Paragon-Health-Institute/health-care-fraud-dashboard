@@ -766,6 +766,17 @@ def get_action_type(title, desc, agency=None, link=None):
                  r'(a |an |the |new )*(task force|strike force|division|unit|'
                  r'office|task\s+team|enforcement\s+team)\b', title_l):
         return 'Structural/Organizational'
+    # Verb + multi-word name: "HCF Section and SDNY Announce Health Care
+    # Fraud Task Force", "Fraud Division Launches West Coast Strike Force".
+    # Limited to task/strike-force nouns, and the modifier words may not be
+    # prepositions or case words, so "Announces Charges Following Strike
+    # Force Investigation" stays enforcement.
+    if re.search(r'\b(?:launch(?:es|ed|ing)?|form(?:s|ed|ing)?|create(?:s|d)?|'
+                 r'establish(?:es|ed|ing)?|announc(?:e|es|ed|ing)|unveil(?:s|ed)?)\s+'
+                 r'(?:(?!(?:following|after|by|from|with|charges?|charged|in|into|'
+                 r'for|on|against|investigation|case|cases|led|probe)\b)'
+                 r'[\w’\'-]+\s+){1,5}(?:task\s+force|strike\s+force)\b', title_l):
+        return 'Structural/Organizational'
     # Nominalized form: "Announces Creation of Interagency Fraud Task Force".
     # Up to 5 modifier words between 'of' and the structural noun. Limited
     # to task-force nouns: 'unit'/'division' false-positive on titles like
