@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Oversight review queue. Items scraped via `update.py --oversight-only` land here, get classified by audit-oversight + ai-review-oversight, and either auto-promote into actions.json or wait for human review.",
-    "last_scraped": "2026-12-13T23:54:58.867406",
+    "last_scraped": "2026-12-15T05:18:51.337866",
     "last_updated": "2026-04-19T17:48:53.435434"
   },
   "items": [
@@ -2272,6 +2272,7 @@
     "https://www.gao.gov/products/gao-27-109010",
     "https://www.gao.gov/products/gao-27-109577",
     "https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2026-improper-payments-fact-sheet",
-    "https://www.gao.gov/products/gao-27-108972"
+    "https://www.gao.gov/products/gao-27-108972",
+    "https://www.gao.gov/products/gao-27-108614"
   ]
 }
