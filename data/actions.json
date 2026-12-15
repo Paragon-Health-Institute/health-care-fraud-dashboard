@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T03:47:37.017397",
+    "last_updated": "2026-12-15T06:32:31.808298",
     "version": "1.0",
     "last_scraped": "2026-12-15T03:47:37.017386"
   },
@@ -25004,6 +25004,28 @@
       "related_agencies": [
         "HHS-OIG"
       ]
+    },
+    {
+      "id": "congress-house-119641",
+      "date": "2026-12-15",
+      "agency": "Congress",
+      "type": "Hearing",
+      "title": "“Protecting Taxpayer Dollars: Eliminating Waste, Fraud and Abuse in SBA Programs”",
+      "amount": "",
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://oversight.house.gov/hearing/protecting-taxpayer-dollars-eliminating-waste-fraud-and-abuse-in-sba-programs/",
+      "link_label": "House Oversight Hearing",
+      "tags": [],
+      "state": "",
+      "source_type": "official",
+      "auto_fetched": true,
+      "entities": [],
+      "_source": "congress.gov committee-meeting 119641",
+      "_committees": [
+        "House Oversight and Government Reform Subcommittee on Delivering on Government Efficiency"
+      ],
+      "_filter_reason": "fraud keyword + HC committee (House Oversight and Government Reform Subcommittee on Delivering on Government Efficiency)"
     }
   ]
 }
