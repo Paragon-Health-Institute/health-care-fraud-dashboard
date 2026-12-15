@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-12T01:38:19.258681",
+    "last_updated": "2026-12-15T03:47:37.017397",
     "version": "1.0",
-    "last_scraped": "2026-12-13T22:58:07.365811"
+    "last_scraped": "2026-12-15T03:47:37.017386"
   },
   "actions": [
     {
@@ -24980,6 +24980,30 @@
       "source_type": "official",
       "auto_fetched": true,
       "related_agencies": []
+    },
+    {
+      "id": "doj-2026-12-14-2678485006",
+      "date": "2026-12-14",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
+      "amount": "$1.5 Million",
+      "amount_numeric": 1500000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Home Health"
+      ],
+      "entities": [],
+      "state": "CA",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
     }
   ]
 }
