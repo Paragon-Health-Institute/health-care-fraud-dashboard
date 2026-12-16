@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T03:01:36.446263",
+    "last_updated": "2026-12-16T18:05:31.451094",
     "version": "1.0",
-    "last_scraped": "2026-12-16T03:01:36.446253"
+    "last_scraped": "2026-12-16T18:05:31.451083"
   },
   "actions": [
     {
@@ -25081,6 +25081,55 @@
       "doj_topics": [
         "Healthcare Fraud",
         "Financial Fraud"
+      ]
+    },
+    {
+      "id": "doj-2026-12-16-1231624434",
+      "date": "2026-12-16",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
+      "amount": "$56 Million",
+      "amount_numeric": 56000000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Wound Care"
+      ],
+      "entities": [],
+      "state": "NV",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-15-3983893776",
+      "date": "2026-12-15",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Raleigh Man Sentenced to 8 Years in Federal Prison, Ordered to Pay $61.5 Million in Healthcare Fraud and Tax Fraud Case",
+      "amount": "$61.5 Million",
+      "amount_numeric": 61500000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-ednc/pr/raleigh-man-sentenced-8-years-federal-prison-ordered-pay-615-million-healthcare-fraud",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Medicaid",
+        "Lab Testing"
+      ],
+      "entities": [],
+      "state": "NC",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
       ]
     }
   ]
