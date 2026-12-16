@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T06:32:31.808298",
+    "last_updated": "2026-12-16T03:01:36.446263",
     "version": "1.0",
-    "last_scraped": "2026-12-15T03:47:37.017386"
+    "last_scraped": "2026-12-16T03:01:36.446253"
   },
   "actions": [
     {
@@ -25026,6 +25026,62 @@
         "House Oversight and Government Reform Subcommittee on Delivering on Government Efficiency"
       ],
       "_filter_reason": "fraud keyword + HC committee (House Oversight and Government Reform Subcommittee on Delivering on Government Efficiency)"
+    },
+    {
+      "id": "doj-2026-12-15-838784632",
+      "date": "2026-12-15",
+      "agency": "DOJ",
+      "type": "Civil Action",
+      "title": "Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds",
+      "amount": "$5 Million",
+      "amount_numeric": 5000000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Medicaid"
+      ],
+      "entities": [],
+      "state": "LA, FL",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ],
+      "doj_topics": [
+        "False Claims Act"
+      ]
+    },
+    {
+      "id": "doj-2026-12-14-4056372264",
+      "date": "2026-12-14",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Middletown Man Who Operated Unlawful Money Transmitting Business is Sentenced",
+      "amount": "$680,571.28",
+      "amount_numeric": 680571.28,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-ct/pr/middletown-man-who-operated-unlawful-money-transmitting-business-sentenced",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare Advantage",
+        "Medicare",
+        "DME"
+      ],
+      "entities": [],
+      "state": "CT",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ],
+      "doj_topics": [
+        "Healthcare Fraud",
+        "Financial Fraud"
+      ]
     }
   ]
 }
