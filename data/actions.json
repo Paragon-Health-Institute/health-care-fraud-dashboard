@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T18:05:31.451094",
+    "last_updated": "2026-12-17T14:29:32.615224",
     "version": "1.0",
-    "last_scraped": "2026-12-16T18:05:31.451083"
+    "last_scraped": "2026-12-17T14:29:32.615215"
   },
   "actions": [
     {
@@ -25126,6 +25126,30 @@
       ],
       "entities": [],
       "state": "NC",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-16-3349593042",
+      "date": "2026-12-16",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme",
+      "amount": "$895,479",
+      "amount_numeric": 895479.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicaid",
+        "Mental Health"
+      ],
+      "entities": [],
+      "state": "VT",
       "source_type": "official",
       "auto_fetched": true,
       "related_agencies": [
