@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Oversight review queue. Items scraped via `update.py --oversight-only` land here, get classified by audit-oversight + ai-review-oversight, and either auto-promote into actions.json or wait for human review.",
-    "last_scraped": "2026-12-16T19:02:48.368173",
+    "last_scraped": "2026-12-17T15:13:08.294733",
     "last_updated": "2026-04-19T17:48:53.435434"
   },
   "items": [
@@ -2275,6 +2275,7 @@
     "https://www.gao.gov/products/gao-27-108972",
     "https://www.gao.gov/products/gao-27-108614",
     "https://www.gao.gov/products/oig-27-03",
-    "https://waysandmeans.house.gov/2026/12/16/icymi-chairman-smith-on-balance-of-power-we-have-19-days-to-do-the-peoples-work/"
+    "https://waysandmeans.house.gov/2026/12/16/icymi-chairman-smith-on-balance-of-power-we-have-19-days-to-do-the-peoples-work/",
+    "https://www.gao.gov/products/gao-27-108107"
   ]
 }
