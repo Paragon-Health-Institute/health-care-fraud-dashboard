@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Oversight review queue. Items scraped via `update.py --oversight-only` land here, get classified by audit-oversight + ai-review-oversight, and either auto-promote into actions.json or wait for human review.",
-    "last_scraped": "2026-12-17T15:13:08.294733",
+    "last_scraped": "2026-12-18T15:07:49.264831",
     "last_updated": "2026-04-19T17:48:53.435434"
   },
   "items": [
@@ -1910,6 +1910,61 @@
       "ai_confidence": 85,
       "ai_reason": "This GAO audit examines federal funding to health-related service organizations, which is a general federal spending review unrelated to fraud detection, improper payments, or program-integrity findin",
       "ai_model": "claude-haiku-4-5-20251001"
+    },
+    {
+      "id": "cms-2026-12-17-3442563888",
+      "date": "2026-12-17",
+      "agency": "CMS",
+      "type": "Rule/Regulation",
+      "title": "Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectuation of the Maximum Fair Price in 2028",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price",
+      "link_label": "CMS Fact Sheet",
+      "social_posts": [],
+      "tags": [
+        "Medicare Advantage",
+        "Medicare",
+        "Pharmacy",
+        "Drug Pricing"
+      ],
+      "entities": [],
+      "state": null,
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [],
+      "flag_reason": "HC program mentioned but no fraud signal — needs AI review",
+      "ai_decision": "not_oversight",
+      "ai_confidence": 85,
+      "ai_reason": "This is a drug pricing policy rule with no mention of fraud, overpayment, or program-integrity findings; it concerns price negotiation mechanics, not oversight of improper payments or fraud.",
+      "ai_model": "claude-haiku-4-5-20251001"
+    },
+    {
+      "id": "gao-2026-12-18-1603177578",
+      "date": "2026-12-18",
+      "agency": "GAO",
+      "type": "Audit",
+      "title": "Medicare Payment Rates: CMS Has Not Fully Addressed Known Issues in Its Process for Valuing Clinician Services",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://www.gao.gov/products/gao-27-108512",
+      "link_label": "GAO Report",
+      "social_posts": [],
+      "tags": [
+        "Medicare"
+      ],
+      "entities": [],
+      "state": null,
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [],
+      "flag_reason": "HC program mentioned but no fraud signal — needs AI review",
+      "ai_decision": "not_oversight",
+      "ai_confidence": 72,
+      "ai_reason": "This GAO audit examines CMS payment valuation methodology for clinician services, which is a payment policy and process issue rather than a healthcare fraud, improper payment, or program-integrity inv",
+      "ai_model": "claude-haiku-4-5-20251001"
     }
   ],
   "rejected_links": [
@@ -2276,6 +2331,8 @@
     "https://www.gao.gov/products/gao-27-108614",
     "https://www.gao.gov/products/oig-27-03",
     "https://waysandmeans.house.gov/2026/12/16/icymi-chairman-smith-on-balance-of-power-we-have-19-days-to-do-the-peoples-work/",
-    "https://www.gao.gov/products/gao-27-108107"
+    "https://www.gao.gov/products/gao-27-108107",
+    "https://www.gao.gov/products/gao-27-108921",
+    "https://www.gao.gov/products/gao-27-108791"
   ]
 }
