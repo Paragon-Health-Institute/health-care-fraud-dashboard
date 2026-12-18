@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17T14:29:32.615224",
+    "last_updated": "2026-12-18T14:01:25.677216",
     "version": "1.0",
-    "last_scraped": "2026-12-17T14:29:32.615215"
+    "last_scraped": "2026-12-18T14:01:25.677205"
   },
   "actions": [
     {
@@ -25150,6 +25150,57 @@
       ],
       "entities": [],
       "state": "VT",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-17-1015889607",
+      "date": "2026-12-17",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Clinic owner sentenced in multimillion-dollar fraud scheme involving non-existent psychotherapy services",
+      "amount": "$1.2 Million",
+      "amount_numeric": 1200000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-sdtx/pr/clinic-owner-sentenced-multimillion-dollar-fraud-scheme-involving-non-existent",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Mental Health",
+        "Assisted Living"
+      ],
+      "entities": [],
+      "state": "TX",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-17-3145118660",
+      "date": "2026-12-17",
+      "agency": "DOJ",
+      "type": "Civil Action",
+      "title": "Florida Pharmacies, Pharmacy Management, and Owners Agree to Pay $11.3 Million to Resolve False Claims Act Allegations",
+      "amount": "$11.3 Million",
+      "amount_numeric": 11300000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-sdfl/pr/florida-pharmacies-pharmacy-management-and-owners-agree-pay-113-million-resolve-false",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Medicaid",
+        "TRICARE",
+        "Pharmacy"
+      ],
+      "entities": [],
+      "state": "FL",
       "source_type": "official",
       "auto_fetched": true,
       "related_agencies": [
