@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-18T14:01:25.677216",
+    "last_updated": "2026-12-19T13:22:39.069112",
     "version": "1.0",
-    "last_scraped": "2026-12-18T14:01:25.677205"
+    "last_scraped": "2026-12-19T13:22:39.069105"
   },
   "actions": [
     {
@@ -25201,6 +25201,49 @@
       ],
       "entities": [],
       "state": "FL",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-18-2313790972",
+      "date": "2026-12-18",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
+      "amount": "$1.5 Million",
+      "amount_numeric": 1500000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [],
+      "entities": [],
+      "state": "VA",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": []
+    },
+    {
+      "id": "doj-2026-12-18-3813105409",
+      "date": "2026-12-18",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
+      "amount": "$9 Million",
+      "amount_numeric": 9000000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Lab Testing"
+      ],
+      "entities": [],
+      "state": "CA",
       "source_type": "official",
       "auto_fetched": true,
       "related_agencies": [
