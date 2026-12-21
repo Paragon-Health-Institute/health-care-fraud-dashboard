@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-19T13:22:39.069112",
+    "last_updated": "2026-12-21T17:00:00.428552",
     "version": "1.0",
-    "last_scraped": "2026-12-20T13:31:17.967539"
+    "last_scraped": "2026-12-21T17:00:00.428542"
   },
   "actions": [
     {
@@ -25244,6 +25244,31 @@
       ],
       "entities": [],
       "state": "CA",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-18-2657129629",
+      "date": "2026-12-18",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Bucks County Physician Pleads Guilty to Health Care Fraud, Distribution of Controlled Substances",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-edpa/pr/bucks-county-physician-pleads-guilty-health-care-fraud-distribution-controlled",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicare",
+        "Nursing Home",
+        "Opioids"
+      ],
+      "entities": [],
+      "state": "PA",
       "source_type": "official",
       "auto_fetched": true,
       "related_agencies": [
