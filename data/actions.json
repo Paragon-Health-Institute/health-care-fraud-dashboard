@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-22T15:06:11.917624",
+    "last_updated": "2026-12-22T15:59:01.780543",
     "version": "1.0",
     "last_scraped": "2026-12-22T15:06:11.917614"
   },
@@ -25330,6 +25330,70 @@
       "related_agencies": [
         "HHS-OIG"
       ]
+    },
+    {
+      "id": "hhs-oig-2026-12-21-673716559",
+      "date": "2026-12-21",
+      "agency": "HHS-OIG",
+      "type": "Audit",
+      "title": "Medicare Improperly Paid $9.6 Million and Could Have Saved $27 Million for Hyaluronic Acid Knee Injections",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://oig.hhs.gov/reports/all/2026/medicare-improperly-paid-96-million-and-could-have-saved-27-million-for-hyaluronic-acid-knee-injections/",
+      "link_label": "HHS-OIG Report",
+      "social_posts": [],
+      "tags": [
+        "Medicare"
+      ],
+      "entities": [],
+      "state": null,
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": []
+    },
+    {
+      "id": "hhs-oig-2026-12-18-900067459",
+      "date": "2026-12-18",
+      "agency": "HHS-OIG",
+      "type": "Audit",
+      "title": "Pennsylvania Made at Least $35.5 Million in Unallowable Managed Care Capitation Payments on Behalf of Incarcerated Medicaid Enrollees",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://oig.hhs.gov/reports/all/2026/pennsylvania-made-at-least-355-million-in-unallowable-managed-care-capitation-payments-on-behalf-of-incarcerated-medicaid-enrollees/",
+      "link_label": "HHS-OIG Report",
+      "social_posts": [],
+      "tags": [
+        "Medicaid",
+        "Medicaid Managed Care"
+      ],
+      "entities": [],
+      "state": "PA",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": []
+    },
+    {
+      "id": "hhs-oig-2026-12-17-2579230075",
+      "date": "2026-12-17",
+      "agency": "HHS-OIG",
+      "type": "Audit",
+      "title": "Saint Anthony Hospital Received At Least $3 Million in Medicare Overpayments",
+      "amount": null,
+      "amount_numeric": 0,
+      "officials": [],
+      "link": "https://oig.hhs.gov/reports/all/2026/saint-anthony-hospital-received-at-least-3-million-in-medicare-overpayments/",
+      "link_label": "HHS-OIG Report",
+      "social_posts": [],
+      "tags": [
+        "Medicare"
+      ],
+      "entities": [],
+      "state": null,
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": []
     }
   ]
 }

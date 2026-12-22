@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Oversight review queue. Items scraped via `update.py --oversight-only` land here, get classified by audit-oversight + ai-review-oversight, and either auto-promote into actions.json or wait for human review.",
-    "last_scraped": "2026-12-21T18:01:47.641637",
+    "last_scraped": "2026-12-22T15:59:01.626508",
     "last_updated": "2026-04-19T17:48:53.435434"
   },
   "items": [
@@ -2333,6 +2333,9 @@
     "https://waysandmeans.house.gov/2026/12/16/icymi-chairman-smith-on-balance-of-power-we-have-19-days-to-do-the-peoples-work/",
     "https://www.gao.gov/products/gao-27-108107",
     "https://www.gao.gov/products/gao-27-108921",
-    "https://www.gao.gov/products/gao-27-108791"
+    "https://www.gao.gov/products/gao-27-108791",
+    "https://www.gao.gov/products/gao-27-108624",
+    "https://www.gao.gov/products/gao-27-108729",
+    "https://oversight.house.gov/release/house-oversight-and-science-committees-release-investigative-findings-on-politicization-of-national-academies-climate-reports/"
   ]
 }
