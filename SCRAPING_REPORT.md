@@ -1,6 +1,6 @@
 # Scraping Coverage Report
 
-*Auto-generated 2026-12-22 18:05 UTC from `build_scraping_report.py`. Source of truth is live code + data; to edit narrative sections, edit `_scraping_report_template.md`. Feed list, scraper descriptions, and coverage counts are regenerated from `update.py`, `.github/workflows/*.yml`, and `data/actions.json`.*
+*Auto-generated 2026-12-23 18:01 UTC from `build_scraping_report.py`. Source of truth is live code + data; to edit narrative sections, edit `_scraping_report_template.md`. Feed list, scraper descriptions, and coverage counts are regenerated from `update.py`, `.github/workflows/*.yml`, and `data/actions.json`.*
 
 Summary: 23 configured feeds, 18 scrape_* functions.
 
@@ -284,7 +284,7 @@ Items are deduped against existing `actions.json` by:
 
 | Source | Items |
 |---|---|
-| DOJ | 815 |
+| DOJ | 816 |
 | HHS-OIG | 119 |
 | CMS | 52 |
 | Congress | 40 |
@@ -295,7 +295,7 @@ Items are deduped against existing `actions.json` by:
 | HHS | 3 |
 | MedPAC | 1 |
 | Media (manual) | 28 |
-| **Total** | **1085** |
+| **Total** | **1086** |
 
 ---
 
