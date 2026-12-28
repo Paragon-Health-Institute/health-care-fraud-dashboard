@@ -16,7 +16,7 @@
         "https://www.cms.gov/files/document/sample-beneficiary-hospice-notification.pdf"
       ],
       "count": 12,
-      "last_checked": "2026-12-21T19:25:22.961536"
+      "last_checked": "2026-12-28T20:18:02.051624"
     },
     "https://oig.hhs.gov/fraud/": {
       "links": [
@@ -31,7 +31,7 @@
         "https://oig.hhs.gov/fraud/consumer-alerts/fraud-alert-fake-grants/"
       ],
       "count": 9,
-      "last_checked": "2026-12-21T19:25:26.791374"
+      "last_checked": "2026-12-28T20:18:05.901255"
     },
     "https://oig.hhs.gov/about-oig/strategic-plan/": {
       "links": [
@@ -40,7 +40,7 @@
         "https://oig.hhs.gov/archives/oig-strategic-plans/"
       ],
       "count": 3,
-      "last_checked": "2026-12-21T19:25:30.550831"
+      "last_checked": "2026-12-28T20:18:09.385652"
     },
     "https://oig.hhs.gov/reports-and-publications/hcfac/": {
       "links": [
@@ -68,7 +68,7 @@
         "https://oig.hhs.gov/reports/all/2006/health-care-fraud-and-abuse-control-program-report-fiscal-year-2005/"
       ],
       "count": 22,
-      "last_checked": "2026-12-21T19:25:34.322877"
+      "last_checked": "2026-12-28T20:18:12.923883"
     },
     "https://www.gao.gov/high-risk-list": {
       "links": [
@@ -89,7 +89,7 @@
         "https://www.gao.gov/products/gao-01-159sp"
       ],
       "count": 15,
-      "last_checked": "2026-12-21T19:25:39.136828"
+      "last_checked": "2026-12-28T20:18:17.447291"
     },
     "https://oig.hhs.gov/compliance/": {
       "links": [
@@ -99,8 +99,8 @@
         "https://oig.hhs.gov/compliance/compliance-resource-material/"
       ],
       "count": 4,
-      "last_checked": "2026-12-21T19:25:42.843528"
+      "last_checked": "2026-12-28T20:18:20.932219"
     }
   },
-  "last_checked": "2026-12-21T19:25:42.843537"
+  "last_checked": "2026-12-28T20:18:20.932230"
 }
