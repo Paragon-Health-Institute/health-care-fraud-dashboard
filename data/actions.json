@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23T15:00:30.646865",
+    "last_updated": "2026-12-28T17:57:52.737372",
     "version": "1.0",
-    "last_scraped": "2026-12-27T14:41:07.526995"
+    "last_scraped": "2026-12-28T17:57:52.737365"
   },
   "actions": [
     {
@@ -25405,6 +25405,30 @@
       "amount_numeric": 3400000.0,
       "officials": [],
       "link": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program",
+      "link_label": "DOJ Press Release",
+      "social_posts": [],
+      "tags": [
+        "Medicaid",
+        "Home Health"
+      ],
+      "entities": [],
+      "state": "MN",
+      "source_type": "official",
+      "auto_fetched": true,
+      "related_agencies": [
+        "HHS-OIG"
+      ]
+    },
+    {
+      "id": "doj-2026-12-23-2329882647",
+      "date": "2026-12-23",
+      "agency": "DOJ",
+      "type": "Criminal Enforcement",
+      "title": "Minnesota Man Pleads Guilty to $3.4 Million Conspiracy to Defraud Medicaid Housing Services Program",
+      "amount": "$3.4 Million",
+      "amount_numeric": 3400000.0,
+      "officials": [],
+      "link": "https://www.justice.gov/usao-mn/pr/minnesota-man-pleads-guilty-34-million-conspiracy-defraud-medicaid-housing-services",
       "link_label": "DOJ Press Release",
       "social_posts": [],
       "tags": [
