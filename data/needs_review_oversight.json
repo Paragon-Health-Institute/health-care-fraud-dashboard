@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Oversight review queue. Items scraped via `update.py --oversight-only` land here, get classified by audit-oversight + ai-review-oversight, and either auto-promote into actions.json or wait for human review.",
-    "last_scraped": "2026-12-30T16:16:40.556313",
+    "last_scraped": "2026-12-31T16:32:14.844512",
     "last_updated": "2026-04-19T17:48:53.435434"
   },
   "items": [
@@ -2338,6 +2338,7 @@
     "https://www.gao.gov/products/gao-27-108729",
     "https://oversight.house.gov/release/house-oversight-and-science-committees-release-investigative-findings-on-politicization-of-national-academies-climate-reports/",
     "https://www.gao.gov/products/gao-27-108875",
-    "https://waysandmeans.house.gov/2026/12/29/committee-report-details-ways-and-means-investigation-exposing-patient-safety-failures-and-broken-trust-in-organ-procurement-system/"
+    "https://waysandmeans.house.gov/2026/12/29/committee-report-details-ways-and-means-investigation-exposing-patient-safety-failures-and-broken-trust-in-organ-procurement-system/",
+    "https://waysandmeans.house.gov/2026/12/29/majority-staff-report-details-ways-and-means-investigation-exposing-patient-safety-failures-and-broken-trust-in-organ-procurement-system/"
   ]
 }
