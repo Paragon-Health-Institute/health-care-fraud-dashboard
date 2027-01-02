@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Oversight review queue. Items scraped via `update.py --oversight-only` land here, get classified by audit-oversight + ai-review-oversight, and either auto-promote into actions.json or wait for human review.",
-    "last_scraped": "2027-01-01T16:48:53.798134",
+    "last_scraped": "2027-01-02T15:27:29.683301",
     "last_updated": "2026-04-19T17:48:53.435434"
   },
   "items": [
